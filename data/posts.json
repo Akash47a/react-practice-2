@@ -1,0 +1,50 @@
+{
+    "posts":[
+  {
+    "id": 1,
+    "title": "Getting Started with React",
+    "post": "React helps developers build interactive user interfaces using reusable components, making web applications faster, organized, and easier to maintain."
+  },
+  {
+    "id": 2,
+    "title": "Why Learn JavaScript",
+    "post": "JavaScript powers modern websites, enabling dynamic content, user interactions, animations, and communication with servers."
+  },
+  {
+    "id": 3,
+    "title": "CSS Flexbox Basics",
+    "post": "Flexbox simplifies layout design by aligning, distributing, and spacing elements efficiently across different screen sizes."
+  },
+  {
+    "id": 4,
+    "title": "Benefits of GitHub",
+    "post": "GitHub helps developers store code, track changes, collaborate with teams, and showcase projects to employers."
+  },
+  {
+    "id": 5,
+    "title": "Responsive Web Design",
+    "post": "Responsive design ensures websites adapt smoothly to mobile, tablet, and desktop screens for better user experience."
+  },
+  {
+    "id": 6,
+    "title": "Introduction to APIs",
+    "post": "APIs allow applications to exchange data and services, enabling features like weather updates and payment processing."
+  },
+  {
+    "id": 7,
+    "title": "Importance of UI Design",
+    "post": "Good UI design improves usability, guides users effectively, and creates visually appealing digital experiences."
+  },
+  {
+    "id": 8,
+    "title": "Learning Data Structures",
+    "post": "Data structures organize information efficiently, helping developers solve problems and optimize application performance."
+  },
+  {
+    "id": 9,
+    "title": "Web Development Journey",
+    "post": "Consistent practice with projects, coding challenges, and real applications accelerates web development skills."
+  }
+  
+]
+}
